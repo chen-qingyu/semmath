@@ -10,7 +10,7 @@
 
 - Eliminate symbol ambiguity
 
-  The same symbol may have different meanings in different contexts. For example, does $\sin^{-1}(x)$ represent $\frac{1}{sin(x)}$ or $\arcsin(x)$? SemMath avoids possible confusion in understanding through clear rules.
+  The same symbol may have different meanings in different contexts. For example, does $\sin^{-1}(x)$ represent $\frac{1}{\sin(x)}$ or $\arcsin(x)$? SemMath avoids possible confusion in understanding through clear rules.
 
 - Resolve symbol conflicts
 
@@ -39,7 +39,7 @@ Under development. Many things waiting to be done.
 
 ### 0. Organization
 
-You can apply to join the [semmath development team](https://github.com/semmath) through email or private message, and become a member of the development team after approval.
+You can apply to join the semmath development team by opening an [Issue](https://github.com/chen-qingyu/semmath/issues) or by sending an email to `chen_qingyu@qq.com`. Once approved, you become a member of the development team.
 
 The following steps apply to those who are not members of the development team.
 

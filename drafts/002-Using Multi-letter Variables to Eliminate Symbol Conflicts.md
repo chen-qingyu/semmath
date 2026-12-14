@@ -3,7 +3,7 @@ title: Using Multi-letter Variables to Eliminate Symbol Conflicts
 author: 青羽
 date: 2024.11.24
 version: 0.1.1
-state: draft
+status: draft
 ---
 
 # 现状

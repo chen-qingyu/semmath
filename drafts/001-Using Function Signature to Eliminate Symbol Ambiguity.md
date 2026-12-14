@@ -3,7 +3,7 @@ title: Using Function Signature to Eliminate Symbol Ambiguity
 author: 青羽
 date: 2024.11.24
 version: 0.2.0
-state: draft
+status: draft
 ---
 
 # 现状
