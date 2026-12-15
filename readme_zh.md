@@ -1,6 +1,6 @@
 # 语义化数学规范
 
-[English](README.md)
+[English](readme.md)
 
 ## 简介
 

@@ -1,6 +1,6 @@
 # Semantic Mathematics Specification
 
-[中文](README_zh.md)
+[中文](readme_zh.md)
 
 ## Brief
 
